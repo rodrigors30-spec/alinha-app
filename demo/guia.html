@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia rápido · Alinha</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="theme-color" content="#0E6B63">
+<style>
+  /* VOICE: calmo e direto, como uma orientação de consultório.
+     IDEA: cartão de exercícios para casa: passos numerados, um por vez.
+     PICTURE: cada parte abre com um botão que leva à tela da demonstração.
+     COLOUR and TYPE: verde-petróleo do Alinha, âmbar só nos avisos; Inter.
+     LAYOUT: uma coluna para celular, sumário no topo. */
+  :root{--bg:#F5F7F6;--card:#fff;--ink:#16211F;--soft:#37443F;--muted:#5A6763;--line:#E1E8E6;--accent:#0E6B63;--accentSoft:#E3F1EE;--amber:#FFF4DC;--amberInk:#6B4A00}
+  *{box-sizing:border-box;min-width:0}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+  header{background:var(--accent);color:#fff;padding:28px max(5vw,18px) 30px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:18px}
+  .brand img{width:34px;height:34px;border-radius:9px;background:#fff}
+  h1{font-size:clamp(28px,6vw,40px);line-height:1.1;margin:0 0 10px;text-wrap:balance}
+  header p{margin:0;max-width:620px;color:#DDEFEA}
+  main{max-width:720px;margin:0 auto;padding:20px 16px 56px}
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 20px}
+  nav a{font-size:14px;color:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;text-decoration:none}
+  section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 20px;margin-bottom:16px}
+  h2{font-size:22px;line-height:1.2;margin:0 0 6px}
+  .sub{color:var(--muted);margin:0 0 14px}
+  ol{margin:0;padding:0;list-style:none;counter-reset:s}
+  ol li{counter-increment:s;position:relative;padding:0 0 14px 44px;color:var(--soft)}
+  ol li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accentSoft);color:var(--accent);font-weight:700;font-size:15px;display:grid;place-items:center}
+  b,strong{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:12px;background:var(--accent);color:#fff;font-weight:600;text-decoration:none;margin:2px 0 16px}
+  .tag{display:inline-block;font-size:13px;font-weight:600;border-radius:999px;padding:1px 9px;background:var(--accentSoft);color:var(--accent);white-space:nowrap}
+  .tag.warn{background:var(--amber);color:var(--amberInk)}
+  .note{background:var(--amber);color:var(--amberInk);border-radius:12px;padding:12px 14px;margin:6px 0 0;font-size:15px}
+  ul{margin:0 0 6px;padding-left:20px;color:var(--soft)}
+  ul li{margin-bottom:6px}
+  footer{text-align:center;color:var(--muted);font-size:14px}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="icons/Icon-192.png" alt="">Alinha</div>
+  <h1>Guia rápido para usar o Alinha</h1>
+  <p>Comece pela sua parte e pelo dia a dia. Depois veja o que o paciente vê e cada tela do painel. Leva uns 15 minutos.</p>
+</header>
+<main>
+  <p class="note"><b>Os botões deste guia abrem uma demonstração.</b> Pacientes, preços, CPF e Pix são de exemplo, e nada fica salvo: ao recarregar a página, tudo volta ao começo. Pode clicar em tudo sem medo. WhatsApp e download de PDF só funcionam na versão de verdade.</p>
+  <nav>
+    <a href="#voce">Sua parte</a><a href="#dia">Seu dia a dia</a><a href="#paciente">1. Paciente marca</a><a href="#ficha">2. Ficha de saúde</a><a href="#agenda">3. Agenda</a>
+    <a href="#evolucao">4. Evolução</a><a href="#pacientes">5. Ficha do paciente</a><a href="#pacotes">6. Pacotes</a>
+    <a href="#alta">7. Recibos e alta</a><a href="#config">8. Configurar</a><a href="#robo">9. WhatsApp</a>
+  </nav>
+
+  <section id="voce">
+    <h2>Sua parte: como você entra</h2>
+    <p class="sub">Você é o dono da clínica e também o fisioterapeuta. A sua parte é o <b>painel</b>: agenda, pacientes, evoluções, pacotes e configurações.</p>
+    <a class="btn" href="./#/painel">Treinar no painel de exemplo</a>
+    <a class="btn" href="../#/painel">Abrir o seu painel de verdade</a>
+    <ol>
+      <li>Na tela inicial, toque em <b>2 · Dono da clínica</b> (ou no botão acima). O cartão <b>3 · Profissional</b> é para quando você tiver outro fisioterapeuta na equipe: ele entra com o login dele e vê só a agenda dele.</li>
+      <li>Na demonstração, se aparecer a tela <b>Entre no painel</b>, use qualquer e-mail e qualquer senha de 8 caracteres (por exemplo, <b>12345678</b>).</li>
+      <li><b>Versão de verdade:</b> <a href="../#/painel">rodrigors30-spec.github.io/alinha-app</a>. Na primeira vez, toque em <b>Criar conta</b> com o seu e-mail e uma senha de 8 caracteres ou mais e avise o Rodrigo: ele liga a sua conta à clínica (endereço, CPF, Pix e CREFITO já preenchidos). Depois é só entrar com o mesmo e-mail e senha.</li>
+      <li>Ponha o app na tela inicial do celular, para abrir como um aplicativo:
+        <ul>
+          <li><b>iPhone (Safari):</b> botão Compartilhar (quadrado com seta) → <b>Adicionar à Tela de Início</b>.</li>
+          <li><b>Android (Chrome):</b> menu ⋮ → <b>Adicionar à tela inicial</b>.</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <section id="dia">
+    <h2>Seu dia a dia em 5 passos</h2>
+    <p class="sub">Depois de configurado, o uso diário é só isto:</p>
+    <ol>
+      <li><b>De manhã:</b> abra a <b>Agenda</b>. Veja quem vem, quem já confirmou pelo WhatsApp e a dor que cada um informou.</li>
+      <li><b>Em cada sessão:</b> toque em <b>Registrar evolução</b> no cartão do paciente, escreva o que fez e o exercício para casa, e toque em <b>Assinar e salvar</b>.</li>
+      <li><b>No fim da sessão:</b> nos três pontinhos ⋮ do cartão, toque em <b>Concluir e receber</b> (ou só <b>Concluir atendimento</b>, se for de pacote já pago).</li>
+      <li><b>No mesmo dia do pagamento:</b> abra a aba <b>Recibos</b>, copie os dados de cada pagamento, emita o recibo no app <b>Receita Federal → Receita Saúde</b> e toque em <b>Marcar como emitido</b>.</li>
+      <li><b>Quando precisar:</b> venda pacotes, gere comprovantes e dê alta pela ficha do paciente (aba <b>Pacientes</b>).</li>
+    </ol>
+    <p class="note">Confirmações, lembretes, pergunta da dor, exercícios e ficha de saúde o WhatsApp manda sozinho. Você não precisa mandar nada.</p>
+  </section>
+
+  <section id="paciente">
+    <h2>1. Como o paciente marca uma sessão</h2>
+    <p class="sub">É a página que você divulga (Instagram, WhatsApp, cartão).</p>
+    <a class="btn" href="./#/demo-fisio">Abrir a página do paciente</a>
+    <ol>
+      <li>Toque em <b>Agendar horário</b>.</li>
+      <li>Escolha o serviço: <b>Avaliação</b> ou <b>Sessão de fisioterapia</b>.</li>
+      <li>Escolha o profissional (você) e depois o <b>dia e o horário</b>. Só aparecem horários livres.</li>
+      <li>Preencha nome e WhatsApp e confirme. Na versão de verdade, a sessão entra na hora na sua agenda (na demonstração, as duas partes não se falam).</li>
+      <li>Na versão de verdade, o paciente recebe a confirmação no WhatsApp e, na véspera, um lembrete com os botões <b>Confirmar presença</b>, <b>Remarcar</b> e <b>Cancelar</b>.</li>
+    </ol>
+  </section>
+
+  <section id="ficha">
+    <h2>2. Ficha de saúde e termo</h2>
+    <p class="sub">Antes da 1ª sessão, o paciente responde a anamnese e assina o termo pelo celular.</p>
+    <a class="btn" href="./#/ficha/demo">Abrir a ficha de exemplo</a>
+    <ol>
+      <li>O paciente conta a queixa, há quanto tempo, a dor de 0 a 10, as doenças, os remédios e a rotina.</li>
+      <li>No fim, lê o termo de consentimento e assina com nome e CPF.</li>
+      <li>Você recebe tudo pronto no prontuário. O que pede cuidado (osteoporose, anticoagulante, marca-passo, gestante…) aparece em <span class="tag warn">amarelo</span> no topo da ficha do paciente.</li>
+    </ol>
+  </section>
+
+  <section id="agenda">
+    <h2>3. Sua agenda do dia</h2>
+    <p class="sub">É a primeira tela do painel. No computador, o menu fica à esquerda; no celular, embaixo.</p>
+    <a class="btn" href="./#/painel">Abrir o painel</a>
+    <ol>
+      <li>No alto ficam os dias. Toque num dia para ver as sessões dele.</li>
+      <li>Cada cartão mostra paciente, horário e etiquetas: <span class="tag">Em atendimento</span> <span class="tag">Pacote 5/10</span> <span class="tag">Dor 3</span> <span class="tag">WhatsApp</span> (marcou pelo robô) e <span class="tag">Confirmou presença</span>.</li>
+      <li>Nos <b>três pontinhos ⋮</b> do cartão você muda a situação: <b>Concluir atendimento</b>, <b>Concluir e receber</b> (Pix, dinheiro ou cartão) ou <b>Marcar falta</b>.</li>
+      <li><b>Novo agendamento</b> marca uma sessão por você mesmo. Comece a digitar o nome e ele acha quem já é paciente.</li>
+    </ol>
+  </section>
+
+  <section id="evolucao">
+    <h2>4. Registrar a evolução</h2>
+    <p class="sub">Leva menos de um minuto e fica assinada com seu nome e CREFITO.</p>
+    <ol>
+      <li>No cartão da Ana (08:00), toque em <b>Registrar evolução</b>.</li>
+      <li>Escreva a <b>Evolução</b> (como chegou, o que mudou) e a <b>Conduta</b> (o que foi feito).</li>
+      <li>Toque nas regiões tratadas e, se quiser, em <b>Marcar segmentos da coluna</b> (C1 a S1).</li>
+      <li>No campo de exercícios para casa, escreva o que o paciente deve fazer. Na versão de verdade, o robô manda isso no WhatsApp e o paciente responde se fez.</li>
+      <li>Toque em <b>Assinar e salvar</b>. Dá para corrigir só nas primeiras 24 horas.</li>
+    </ol>
+  </section>
+
+  <section id="pacientes">
+    <h2>5. Ficha do paciente</h2>
+    <p class="sub">Tudo de um paciente numa tela só.</p>
+    <ol>
+      <li>No menu, toque em <b>Pacientes</b> e busque por nome ou WhatsApp. Abra a <b>Ana Souza</b>.</li>
+      <li>Veja o <b>pacote</b> (sessões feitas, marcadas e a marcar), o <b>gráfico da dor</b> caindo de 8 para 3, a <b>ficha de saúde</b> e as <b>evoluções</b> assinadas.</li>
+      <li>Botões no alto: <b>Registrar evolução</b>, <b>Anotar dor</b>, <b>Agendar sessão</b>, <b>Vender pacote</b> e <b>Dar alta</b>.</li>
+      <li>Para cadastrar alguém novo: <b>Pacientes → Cadastrar paciente</b>.</li>
+    </ol>
+  </section>
+
+  <section id="pacotes">
+    <h2>6. Vender e receber pacotes</h2>
+    <ol>
+      <li>Na ficha do paciente, toque em <b>Vender pacote</b> e escolha um modelo (ex.: 10 sessões) ou monte um.</li>
+      <li>Receba na hora ou depois: fica <b>"a receber"</b> na ficha até você tocar em <b>Receber</b>.</li>
+      <li>Cada sessão marcada desconta do pacote sozinha. Na agenda aparece <span class="tag">Pacote 5/10</span>.</li>
+      <li>Na versão de verdade, quando o pacote acaba, o robô oferece a renovação com o Pix já pronto.</li>
+    </ol>
+  </section>
+
+  <section id="alta">
+    <h2>7. Recibos (Receita Saúde) e relatório de alta</h2>
+    <p class="sub">Desde 2025, quem atende como pessoa física emite o recibo oficial no <b>Receita Saúde</b>, da Receita Federal. É ele que vale para o paciente no Imposto de Renda.</p>
+    <ol>
+      <li>Ao receber um pagamento, o Alinha pede o <b>CPF do paciente</b> (uma vez só; depois fica salvo na ficha). Sem CPF o recibo oficial não sai.</li>
+      <li>A aba <b>Recibos</b> lista os pagamentos do mês: data, paciente, CPF, valor e descrição. Toque em <b>Copiar dados</b>, emita no app <b>Receita Federal</b> (opção <b>Receita Saúde</b>, com a conta gov.br prata ou ouro) ou no <b>Carnê-Leão Web</b> e depois toque em <b>Marcar como emitido</b>.</li>
+      <li>No topo da aba aparece o <b>total recebido no mês</b>, que é o valor do carnê-leão. <b>Copiar resumo do mês</b> gera a lista para mandar ao seu contador.</li>
+      <li>O botão <b>Recibo</b> na ficha do paciente gera um <b>comprovante de pagamento</b> em PDF (valor por extenso e seu CPF), útil para o reembolso do plano. Ele não substitui o recibo do Receita Saúde.</li>
+      <li><b>Dar alta</b> abre o relatório já preenchido com as sessões, a queda da dor e as regiões tratadas. Escolha o motivo, ajuste o texto e confirme: sai um PDF assinado, com o gráfico da dor.</li>
+    </ol>
+  </section>
+
+  <section id="config">
+    <h2>8. Configurar (uma vez só, na versão de verdade)</h2>
+    <p class="sub">O quadro <b>"Para abrir a agenda"</b>, no topo do painel, mostra o que falta.</p>
+    <ul>
+      <li><b>Serviços</b>: nome, duração e preço (ex.: Avaliação, 60 min) e os modelos de pacote.</li>
+      <li><b>Equipe</b>: seus dias e horários de atendimento, o almoço e quantos pacientes você atende ao mesmo tempo.</li>
+      <li><b>Clínica</b>: endereço, WhatsApp, chave Pix, seu CPF (para o comprovante e o Receita Saúde) e quais mensagens automáticas o robô manda.</li>
+      <li>Depois, use <b>Copiar link de agendamento</b> e divulgue.</li>
+    </ul>
+  </section>
+
+  <section id="robo">
+    <h2>9. O que o WhatsApp faz sozinho</h2>
+    <p class="sub">Na versão de verdade, sem você precisar mandar nada:</p>
+    <ul>
+      <li>Confirmação ao marcar e lembrete na véspera, com botões.</li>
+      <li>Pergunta a dor de 0 a 10 antes da sessão. A nota cai no gráfico.</li>
+      <li>Manda os exercícios para casa e o paciente responde <b>Fiz</b> ou <b>Tive dificuldade</b>.</li>
+      <li>Manda a ficha de saúde antes da 1ª sessão.</li>
+      <li>Oferece renovar o pacote com Pix e chama quem sumiu há 30 dias.</li>
+    </ul>
+    <p class="note">Cada mensagem pode ser ligada ou desligada na aba <b>Clínica</b>.</p>
+  </section>
+
+  <footer>Ficou alguma dúvida ou quer mudar algo? Fale com o Rodrigo.<br><a href="./">Voltar ao Alinha</a></footer>
+</main>
+</body>
+</html>
